@@ -2,15 +2,14 @@
 import Image from "next/image";
 import {Button} from "@/components/ui/button"
 import {useTheme} from "next-themes";
+import ChatInputBox from "./_components/ChatInputBox";
 
 export default function Home() {
   const {setTheme} = useTheme();
   return (
    <div>
-    
-    <Button>Button</Button>
-    <Button onClick={()=>setTheme('dark')}>DarkMode</Button>
-    <Button onClick={()=>setTheme('light')}>LightMode</Button>
+    <ChatInputBox/>
+
    </div>
     
   );
